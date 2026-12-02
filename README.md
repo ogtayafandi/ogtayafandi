@@ -35,6 +35,6 @@ Github | Gitlab | Bitbucket
 
 💬 Linkedin: <a href="https://www.linkedin.com/in/ogtayafandi/" target="_blank">ogtayafandi</a>
 <br/>
-📝 Medium: <a href="https://medium.com/@ogtayafandi" target="_blank">ogtayafandi</a>
-<br/>
 📩 Email: <a href="mailto:afandiogtay@gmail.com">afandiogtay@gmail.com</a>
+<br/>
+🌐 Portfolio: https://afandi.space
