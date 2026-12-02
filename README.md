@@ -37,4 +37,4 @@ Github | Gitlab | Bitbucket
 <br/>
 📩 Email: <a href="mailto:afandiogtay@gmail.com">afandiogtay@gmail.com</a>
 <br/>
-🌐 Portfolio: <a href="https://www.linkedin.com/in/ogtayafandi/" target="_blank">https://afandi.space</a>
+🌐 Portfolio: <a href="https://afandi.space" target="_blank">afandi.space</a>
